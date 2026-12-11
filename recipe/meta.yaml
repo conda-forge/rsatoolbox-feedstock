@@ -1,17 +1,17 @@
 {% set name = "rsatoolbox" %}
-{% set version = "0.3.2" %}
+{% set version = "1.0.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/rsatoolbox-{{ version }}.tar.gz
-  sha256: e696f1c896ab80197fe0abd3556cce2989f107de494397ca9bef5a434823334c
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/rsatoolbox-{{ version }}.tar.gz
+  sha256: 3cb4cc0d68a32e2eb322a52e69de3160901a236f4b832d5a59557f08ef81e8ca
 
 build:
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 1
+  number: 0
 
 requirements:
   build:
